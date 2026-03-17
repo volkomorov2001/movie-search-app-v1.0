@@ -1,0 +1,100 @@
+body {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+}
+
+.search-box {
+    margin-top: 102px;
+    display: flex;
+    gap: 24px;
+    padding-left: 200px;
+}
+
+#searchInput {
+    width: 500px;
+    font-size: 32px;
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+
+.btn {
+    color: #FFFFFF;
+    background-color: #0094FF;
+    padding: 10px 70px;
+    font-size: 32px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.btn:hover {
+    background-color: #000000;
+}
+
+.results-container {
+    margin-top: 48px;
+    display: flex;
+    gap: 65px;
+    flex-direction: column;
+    padding-left: 200px;
+}
+
+.films-search-error {
+    font-weight: 700;
+    font-size: 40px;
+
+}
+
+.description-link {
+    text-decoration: none;
+    color: #000000;
+
+}
+
+.movie-box {
+    display: flex;
+    gap: 65px;
+    width: 660px;
+}
+
+.movie-box:hover {
+    cursor: pointer;
+    background-color: #D9D9D9;
+    padding: 40px 33px;
+    border-radius: 35px;
+}
+
+
+
+
+
+
+
+.back-block {
+    padding-top: 60px;
+    padding-left: 172px;
+}
+.back-link {
+    text-decoration: none;
+    color: #000000;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.movie-details {
+    padding-left: 172px;
+    margin-top: 125px;
+    display: flex;
+    gap: 90px;
+}
+span {
+    color: #0094FF;
+    font-size: 30px;
+    padding-left: 24px;
+}
+
+.plot {
+    padding-left: 272px;
+    margin-top: 75px;
+    width: 959px;
+    font-size: 30px;
+    line-height: 100%;
+}
